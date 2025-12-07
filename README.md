@@ -11,3 +11,5 @@ curl localhost:8000/api/v1/users -X POST -d '{"firstName":"John","lastName":"Cen
 ```bash 
 curl localhost:8000/api/v1/users/1
 ```
+
+
